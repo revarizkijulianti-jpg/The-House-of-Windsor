@@ -43,6 +43,35 @@ musicToggle?.addEventListener("click", async () => {
     }
 
     updateMusicButton();
+    
+// BACKGROUND MUSIC CONTROL
+const royalMusic = document.getElementById("royalMusic");
+const musicToggle = document.getElementById("musicToggle");
+
+if (royalMusic && musicToggle) {
+    royalMusic.volume = 0.4;
+
+    musicToggle.addEventListener("click", async () => {
+        if (royalMusic.paused) {
+            try {
+                await royalMusic.play();
+                musicToggle.textContent = "♫ Music: ON";
+            } catch (error) {
+                console.error("Music playback failed:", error);
+                musicToggle.textContent = "♫ Music: OFF";
+                alert("Musik gagal diputar. Periksa file audio dan alamatnya.");
+            }
+        } else {
+            royalMusic.pause();
+            musicToggle.textContent = "♫ Music: OFF";
+        }
+    });
+
+    royalMusic.addEventListener("error", () => {
+        console.error("Audio file could not be loaded:", royalMusic.error);
+    });
+}
+
 });
 
 soundToggle?.addEventListener("click", () => {
