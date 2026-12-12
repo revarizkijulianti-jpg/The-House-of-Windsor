@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The history of the House of Windsor from 1917 to the present.">
+    <title>The House of Windsor | Royal Chronicle</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Background music -->
+<audio id="royalMusic" loop preload="auto">
+    <source src="audio/Bloody Mary (Remix) spedup.mp3" type="audio/mpeg">
+</audio>
+
+<div class="grain"></div>
+
+<header class="topbar">
+
+    <a class="brand" href="#home">
+        <span class="crown">♛</span>
+        <span>
+            THE WINDSOR<br>
+            <small>ROYAL CHRONICLE</small>
+        </span>
+    </a>
+
+    <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+
+    <nav id="navigation">
+        <a href="#story">The Story</a>
+        <a href="#monarchs">Monarchs</a>
+        <a href="#family">Family Tree</a>
+        <a href="#legacy">Legacy</a>
+    </nav>
+
+    <div class="topbar-actions">
+        <button type="button" class="music-button" id="musicToggle">
+            ♫ Music: OFF
+        </button>
+
+        <button type="button" class="sound-toggle" id="soundToggle">
+            ♫ Narration: <b id="soundState">On</b>
+        </button>
+    </div>
+
+</header>
+
+<main>
+
+    <!-- HERO SECTION -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-shade"></div>
+
+        <div class="hero-content reveal">
+
+            <p class="eyebrow">
+                A CENTURY OF CROWN, CHANGE &amp; CONTINUITY
+            </p>
+
+            <div class="gold-line"></div>
+
+            <h1>
+                The House<br>
+                <em>of Windsor</em>
+            </h1>
+
+            <p class="hero-sub">
+                A living history of the British Royal Family,
+                from its defining moment in 1917 to the modern monarchy.
+            </p>
+
+            <a href="#story" class="gold-button">
+                Explore the Chronicle →
+            </a>
+
+            <p class="hero-date">
+                ESTABLISHED 17 JULY 1917
+            </p>
+
+        </div>
+
+        <div class="hero-caption">
+            WINDSOR CASTLE · ENGLAND
+        </div>
+
+        <div class="scroll-mark">
+            SCROLL TO DISCOVER ↓
+        </div>
+
+    </section>
+
+
+    <!-- HISTORY SECTION -->
+
+    <section class="intro section-wrap reveal" id="story">
+
+        <p class="eyebrow">THE BEGINNING · 1917</p>
+
+        <h2>
+            A name that shaped<br>
+            <em>a modern dynasty.</em>
+        </h2>
+
+        <div class="intro-grid">
+
+            <p class="lead">
+                The House of Windsor was born during the First World War.
+                On 17 July 1917, King George V announced that the British
+                Royal Family would leave behind the name Saxe-Coburg-Gotha
+                and adopt the name Windsor.
+            </p>
+
+            <div class="intro-copy">
+
+                <p>
+                    The decision reflected strong anti-German feeling
+                    in wartime Britain. The new name, inspired by
+                    Windsor Castle, gave the monarchy a distinctly
+                    British identity.
+                </p>
+
+                <p>
+                    Since then, the family has navigated abdication,
+                    a world war, social transformation, a record-breaking
+                    reign and a new chapter under King Charles III.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="fact-strip">
+
+            <div>
+                <strong>1917</strong>
+                <span>THE HOUSE IS NAMED</span>
+            </div>
+
+            <div>
+                <strong>5</strong>
+                <span>WINDSOR MONARCHS</span>
+            </div>
+
+            <div>
+                <strong>2022</strong>
+                <span>A NEW REIGN BEGINS</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- TIMELINE -->
+
+    <section class="timeline-section">
+
+        <div class="section-wrap">
+
+            <p class="eyebrow">A CENTURY IN MOMENTS</p>
+
+            <h2>
+                The royal <em>timeline</em>
+            </h2>
+
+            <div class="timeline" id="timeline"></div>
+
+        </div>
+
+    </section>
+
+
+    <!-- MONARCHS -->
+
+    <section class="monarch-section section-wrap" id="monarchs">
+
+        <div class="section-heading">
+
+            <div>
+                <p class="eyebrow">THE SOVEREIGNS</p>
+
+                <h2>
+                    Five monarchs.<br>
+                    <em>One enduring house.</em>
+                </h2>
+            </div>
+
+            <p class="section-note">
+                Meet the five sovereigns of the House of Windsor
+                and explore the defining moments of their reigns.
+            </p>
+
+        </div>
+
+        <div class="monarch-grid" id="monarchGrid"></div>
+
+    </section>
+
+
+    <!-- FAMILY TREE -->
+
+    <section class="family-section" id="family">
+
+        <div class="section-wrap">
+
+            <p class="eyebrow">
+                THE PEOPLE BEHIND THE CROWN
+            </p>
+
+            <h2>
+                A family across <em>generations.</em>
+            </h2>
+
+            <p class="family-intro">
+                Explore the central family lines, spouses and descendants.
+                Select any portrait to hear the name spoken by your browser's
+                voice and read a short biography.
+            </p>
+
+            <div class="family-controls">
+
+                <input
+                    type="search"
+                    id="familySearch"
+                    placeholder="Search a name, title or relationship..."
+                >
+
+                <div class="filters" id="filters">
+
+                    <button type="button" class="filter active" data-filter="all">
+                        All
+                    </button>
+
+                    <button type="button" class="filter" data-filter="founders">
+                        Founders
+                    </button>
+
+                    <button type="button" class="filter" data-filter="monarchs">
+                        Monarchs
+                    </button>
+
+                    <button type="button" class="filter" data-filter="generation">
+                        Modern Family
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="family-grid" id="familyGrid"></div>
+
+            <p class="tree-note">
+                The family tree is a curated overview of prominent direct
+                descendants and spouses, not an exhaustive register of
+                every living or deceased relative.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- LEGACY -->
+
+    <section class="legacy-section section-wrap" id="legacy">
+
+        <div class="legacy-card">
+
+            <p class="eyebrow">THE WINDSOR LEGACY</p>
+
+            <h2>
+                Tradition meets<br>
+                <em>transformation.</em>
+            </h2>
+
+            <p>
+                The modern House of Windsor is both an institution
+                and a family. Its public role has evolved alongside
+                Britain and the Commonwealth, while the Crown continues
+                to represent constitutional continuity.
+            </p>
+
+            <a
+                href="https://www.royal.uk/house-windsor"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-link"
+            >
+                Read the official royal history ↗
+            </a>
+
+        </div>
+
+        <div class="legacy-image"></div>
+
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="footer-mark">♛</div>
+
+    <p>THE HOUSE OF WINDSOR</p>
+
+    <small>
+        A digital chronicle · History, family and heritage
+    </small>
+
+    <div class="footer-links">
+
+        <a href="https://www.royal.uk/" target="_blank" rel="noopener noreferrer">
+            The Royal Family
+        </a>
+
+        <a href="https://www.npg.org.uk/" target="_blank" rel="noopener noreferrer">
+            National Portrait Gallery
+        </a>
+
+    </div>
+
+    <small class="copyright">
+        An independent educational project.
+        Portraits are loaded from Wikimedia Commons.
+    </small>
+
+    <small class="footer-credit">
+        Created by Reva Rizki Julianti
+    </small>
+
+</footer>
+
+
+<!-- PROFILE POPUP -->
+
+<dialog id="profileDialog">
+
+    <button type="button" class="dialog-close" id="dialogClose">
+        ×
+    </button>
+
+    <div id="profileContent"></div>
+
+</dialog>
+
+
+<script src="script.js" defer></script>
+
+</body>
+</html>
