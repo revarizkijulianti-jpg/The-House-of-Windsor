@@ -14,8 +14,12 @@ if (music) {
     music.volume = 0.35;
 }
 
-function updateMusicButton() {
+function updateMusicButton(labelOverride = null) {
     if (!musicToggle) return;
+    if (labelOverride) {
+        musicToggle.textContent = labelOverride;
+        return;
+    }
     musicToggle.textContent = musicIsPlaying
         ? "♫ Music: ON"
         : "♫ Music: OFF";
@@ -29,49 +33,22 @@ function updateSoundButton() {
 musicToggle?.addEventListener("click", async () => {
     if (!music) return;
 
-    if (musicIsPlaying) {
+    if (!music.paused) {
         music.pause();
         musicIsPlaying = false;
-    } else {
-        try {
-            await music.play();
-            musicIsPlaying = true;
-        } catch (error) {
-            musicIsPlaying = false;
-            console.warn("Music could not start:", error);
-        }
+        updateMusicButton();
+        return;
     }
 
-    updateMusicButton();
-    
-// BACKGROUND MUSIC CONTROL
-const royalMusic = document.getElementById("royalMusic");
-const musicToggle = document.getElementById("musicToggle");
-
-if (royalMusic && musicToggle) {
-    royalMusic.volume = 0.4;
-
-    musicToggle.addEventListener("click", async () => {
-        if (royalMusic.paused) {
-            try {
-                await royalMusic.play();
-                musicToggle.textContent = "♫ Music: ON";
-            } catch (error) {
-                console.error("Music playback failed:", error);
-                musicToggle.textContent = "♫ Music: OFF";
-                alert("Musik gagal diputar. Periksa file audio dan alamatnya.");
-            }
-        } else {
-            royalMusic.pause();
-            musicToggle.textContent = "♫ Music: OFF";
-        }
-    });
-
-    royalMusic.addEventListener("error", () => {
-        console.error("Audio file could not be loaded:", royalMusic.error);
-    });
-}
-
+    try {
+        await music.play();
+        musicIsPlaying = true;
+        updateMusicButton();
+    } catch (error) {
+        musicIsPlaying = false;
+        console.warn("Music could not start:", error);
+        updateMusicButton("♫ Music: Error");
+    }
 });
 
 soundToggle?.addEventListener("click", () => {
