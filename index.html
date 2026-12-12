@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -9,7 +8,6 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
@@ -17,14 +15,13 @@
 
 <body>
 
-<!-- BACKGROUND MUSIC -->
+<!-- Background music -->
 <audio id="royalMusic" loop preload="auto">
-    <source src="./audio/musik.mp3" type="audio/mpeg">
+    <source src="audio/mary.mp3" type="audio/mpeg">
 </audio>
 
 <div class="grain"></div>
 
-<!-- HEADER -->
 <header class="topbar">
 
     <a class="brand" href="#home">
@@ -35,9 +32,7 @@
         </span>
     </a>
 
-    <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open menu">
-        ☰
-    </button>
+    <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
 
     <nav id="navigation">
         <a href="#story">The Story</a>
@@ -47,7 +42,6 @@
     </nav>
 
     <div class="topbar-actions">
-
         <button type="button" class="music-button" id="musicToggle">
             ♫ Music: OFF
         </button>
@@ -55,7 +49,6 @@
         <button type="button" class="sound-toggle" id="soundToggle">
             ♫ Narration: <b id="soundState">On</b>
         </button>
-
     </div>
 
 </header>
@@ -63,6 +56,7 @@
 <main>
 
     <!-- HERO SECTION -->
+
     <section class="hero" id="home">
 
         <div class="hero-shade"></div>
@@ -107,6 +101,7 @@
 
 
     <!-- HISTORY SECTION -->
+
     <section class="intro section-wrap reveal" id="story">
 
         <p class="eyebrow">THE BEGINNING · 1917</p>
@@ -167,6 +162,7 @@
 
 
     <!-- TIMELINE -->
+
     <section class="timeline-section">
 
         <div class="section-wrap">
@@ -185,6 +181,7 @@
 
 
     <!-- MONARCHS -->
+
     <section class="monarch-section section-wrap" id="monarchs">
 
         <div class="section-heading">
@@ -211,6 +208,7 @@
 
 
     <!-- FAMILY TREE -->
+
     <section class="family-section" id="family">
 
         <div class="section-wrap">
@@ -273,6 +271,7 @@
 
 
     <!-- LEGACY -->
+
     <section class="legacy-section section-wrap" id="legacy">
 
         <div class="legacy-card">
@@ -310,6 +309,7 @@
 
 
 <!-- FOOTER -->
+
 <footer>
 
     <div class="footer-mark">♛</div>
@@ -333,18 +333,15 @@
     </div>
 
     <small class="copyright">
-        An independent educational project.
+        Created by Reva Rizki Julianti · An independent educational project.
         Portraits are loaded from Wikimedia Commons.
-    </small>
-
-    <small class="footer-credit">
-        Created by Reva Rizki Julianti
     </small>
 
 </footer>
 
 
 <!-- PROFILE POPUP -->
+
 <dialog id="profileDialog">
 
     <button type="button" class="dialog-close" id="dialogClose">
@@ -356,7 +353,6 @@
 </dialog>
 
 
-<!-- JAVASCRIPT -->
 <script src="script.js" defer></script>
 
 </body>
