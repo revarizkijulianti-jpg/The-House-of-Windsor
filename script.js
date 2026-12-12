@@ -655,7 +655,6 @@ function observeReveal() {
     }, { threshold: 0.01 });
 
     elements.forEach(el => observer.observe(el));
-    const bgMusic = new Audio("https://audio.com/john_13/audio/bloody-mary-remix-spedup.com/audio/lagu.mp3");
 }
 
 window.addEventListener("scroll", revealVisibleElements, { passive: true });
